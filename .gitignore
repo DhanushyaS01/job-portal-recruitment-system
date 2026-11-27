@@ -3,3 +3,34 @@
 .DS_Store
 dist/
 coverage/
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+client/.env
+server/.env
+
+# Build files
+dist/
+build/
+
+# Logs
+npm-debug.log*
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary Codex build output
+.codex-build-check/
